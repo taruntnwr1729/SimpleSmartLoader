@@ -4,7 +4,7 @@
 # Create launch executable from launch.c
 
 CC = gcc
-CFLAGS = -m32 -Wall -Wextra
+CFLAGS = -m32 -Wall -Wextra -I../loader
 
 TARGET = ../bin/launch
 SRC = launch.c

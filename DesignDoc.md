@@ -8,6 +8,7 @@
 | Field | Details |
 | :--- | :--- |
 | **Authors & Roll Numbers** | Tarun Tanwar (2025514) & Parth Sugandh (2025367) |
+| **Github** | https://github.com/taruntnwr1729/SimpleSmartLoader/ |
 | **Course / Assignment** | Operating Systems / Systems Programming Project |
 | **Date of Submission** | 1 November 2026 |
 | **Target Platform** | Linux x86 (`ELF32` / `EM_386`) |

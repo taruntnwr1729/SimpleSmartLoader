@@ -2,6 +2,8 @@
 
 A custom 32-bit ELF loader in C implementing demand paging and memory metrics tracking.
 
+Submitted by Tarun Tanwar 2025514 and Parth Sugandh 2025367
+
 ## Prerequisites
 
 ```bash

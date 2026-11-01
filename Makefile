@@ -1,16 +1,19 @@
-#invoke make inside following directories and in this order: loader, launch, fib
-#move the lib_simpleloader.so and launch binaries inside bin directory
+#Compile the launch.c by linking it with the lib_simpleloader.so
+
 #Provide the command for cleanup
-# Build all components of SimpleLoader
+# Create launch executable from launch.c
 
-SUBDIRS = loader launcher test
+CC = gcc
+CFLAGS = -m32 -Wall -Wextra -I../loader
 
-all:
-	$(MAKE) -C loader
-	$(MAKE) -C launcher
-	$(MAKE) -C test
+TARGET = ../bin/launch
+SRC = launch.c
+
+all: $(TARGET)
+
+$(TARGET): $(SRC) ../loader/loader.h ../bin/lib_simpleloader.so
+	mkdir -p ../bin
+	$(CC) $(CFLAGS) -o $(TARGET) $(SRC) -L../bin -l_simpleloader -Wl,-rpath,'$$ORIGIN'
 
 clean:
-	$(MAKE) -C loader clean
-	$(MAKE) -C launcher clean
-	$(MAKE) -C test clean
+	rm -f $(TARGET)
